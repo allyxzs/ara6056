@@ -1,0 +1,33 @@
+{
+ "n": 6056,
+ "name": "Urban Trees & Green Planner",
+ "function": "Map of street and square trees",
+ "palette": "#4ade80",
+ "layout": "field",
+ "port": 60560,
+ "defaults": [
+  120.0,
+  30.0,
+  6.0,
+  10.0
+ ],
+ "result": [
+  90,
+  9.0,
+  90.0,
+  25.0
+ ],
+ "inputs": [
+  "Trees to map",
+  "Already mapped",
+  "Mapped per week",
+  "Weeks of mapping"
+ ],
+ "outputs": [
+  "Trees still to map",
+  "Needed per week",
+  "Projected mapped",
+  "Mapping progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"38\" r=\"24\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"6\"/><path d=\"M60 62 v40 M60 84 l-16-14 M60 76 l16-16 M40 104 h40\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"32\" r=\"4\" fill=\"#4ade80\"/><circle cx=\"72\" cy=\"44\" r=\"4\" fill=\"#4ade80\"/></svg>"
+}
