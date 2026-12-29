@@ -1,0 +1,10 @@
+name: ara6056
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Trees & Green Planner — map of street and square trees (ARA 6056, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6056:
+    main: src/main.cr
